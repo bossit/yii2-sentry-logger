@@ -13,9 +13,9 @@
   ],
   "type": "extension",
   "require": {
-    "php": "^7.1",
+    "php": ">=7.1",
     "yiisoft/yii2": "~2.0.0",
-    "sentry/sdk": "^2.0 || ^3.0"
+    "sentry/sdk": "^2.0 || ^3.0 || ^4.0"
   },
   "repositories": [
     {
